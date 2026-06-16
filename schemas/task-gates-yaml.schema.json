@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "task-gates.yaml",
+  "type": "object",
+  "required": ["tasks"],
+  "additionalProperties": false,
+  "properties": {
+    "pattern_map": {
+      "type": "object",
+      "required": ["path", "sha256", "required"],
+      "additionalProperties": false,
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+        "required": {"type": "boolean"}
+      }
+    },
+    "tasks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+
+        "type": "object",
+        "required": ["id", "description", "required_evidence", "completion_rule"],
+        "additionalProperties": false,
+        "oneOf": [
+          {
+            "required": ["pattern_refs"],
+            "not": {"required": ["pattern_not_applicable_reason"]}
+          },
+          {
+            "required": ["pattern_not_applicable_reason"],
+            "not": {"required": ["pattern_refs"]}
+          },
+          {
+            "not": {
+              "anyOf": [
+                {"required": ["pattern_refs"]},
+                {"required": ["pattern_not_applicable_reason"]}
+              ]
+            }
+          }
+        ],
+        "properties": {
+          "id": {"type": "string"},
+          "source": {"type": "string"},
+          "description": {"type": "string"},
+          "independent": {"type": "boolean"},
+          "pattern_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string", "pattern": "^PM-[0-9]{3,}$"}
+          },
+          "pattern_not_applicable_reason": {"type": "string", "minLength": 1},
+          "required_evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["type"],
+              "properties": {
+                "type": {"enum": ["test", "e2e_test", "integration_test", "file", "diff", "command", "commit"]},
+                "command": {"type": "string"},
+                "path": {"type": "string"},
+                "scope": {"type": "string"}
+              }
+            }
+          },
+          "completion_rule": {"enum": ["all_evidence_present", "any_evidence_present"]}
+        }
+      }
+    },
+    "task_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "status": {"enum": ["pass", "fail", "blocked", "skipped"]},
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": true,
+              "required": ["type", "level"],
+              "properties": {
+                "type": {"type": "string"},
+                "level": {
+                  "type": "string",
+                  "enum": ["claimed", "observed", "verified"],
+                  "description": "Evidence confidence: claimed=agent declares; observed=system saw command/invocation; verified=exit code+artifact hash+test result matched"
+                },
+                "command": {"type": "string"},
+                "format": {"enum": ["pytest-json", "junit-xml", "go-test-json"]},
+                "result": {"type": "string"},
+                "output_ref": {"type": "string"},
+                "path": {"type": "string"},
+                "sha256": {"type": "string"},
+                "base_ref": {"type": "string"},
+                "files": {"type": "array", "items": {"type": "string"}},
+                "sha": {"type": "string"},
+                "exit_code": {"type": "integer"},
+                "head_ref": {"type": "string"},
+                "collected_at": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "review_findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "source", "source_sha256", "priority", "severity", "area", "finding", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "source": {"type": "string"},
+          "source_sha256": {"type": "string"},
+          "priority": {"type": "string"},
+          "severity": {"type": "string"},
+          "area": {"type": "string"},
+          "finding": {"type": "string"},
+          "evidence": {"type": "string"},
+          "required_action": {"type": "string"},
+          "status": {"enum": ["open", "fixed", "accepted", "non-goal"]},
+          "source_changed_from_sha256": {"type": "string"},
+          "resolution_task": {"type": ["string", "null"]},
+          "fix_evidence": {"type": ["string", "null"]},
+          "justification": {"type": ["string", "null"]},
+          "user_confirmed": {"type": "boolean"},
+          "non_goal_ref": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "quality_fixes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "source": {"type": "string"},
+          "description": {"type": "string"},
+          "commit": {"type": "string"},
+          "verified_by": {"type": "string"}
+        }
+      }
+    }
+  }
+}

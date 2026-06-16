@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": ".sppl/codebase/MANIFEST.yaml",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "mapper_version",
+    "mapped_commit",
+    "generated_at",
+    "generated_from_dirty_worktree",
+    "tracked_inputs",
+    "discovery_patterns",
+    "documents"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "integer", "const": 1},
+    "mapper_version": {"type": "string", "minLength": 1},
+    "mapped_commit": {"type": "string", "pattern": "^[0-9a-fA-F]{40}$"},
+    "generated_at": {"type": "string", "minLength": 1},
+    "generated_from_dirty_worktree": {"type": "boolean"},
+    "tracked_inputs": {
+      "type": "object",
+      "required": [
+        "dependency_manifests",
+        "module_descriptors",
+        "build_configs",
+        "entrypoints",
+        "test_configs",
+        "integration_configs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "dependency_manifests": {"type": "array", "items": {"type": "string"}},
+        "module_descriptors": {"type": "array", "items": {"type": "string"}},
+        "build_configs": {"type": "array", "items": {"type": "string"}},
+        "entrypoints": {"type": "array", "items": {"type": "string"}},
+        "test_configs": {"type": "array", "items": {"type": "string"}},
+        "integration_configs": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "discovery_patterns": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "topology_hash": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9a-fA-F]{64}$"
+    },
+    "documents": {
+      "type": "object",
+      "required": [
+        "STACK.md",
+        "INTEGRATIONS.md",
+        "ARCHITECTURE.md",
+        "STRUCTURE.md",
+        "CONVENTIONS.md",
+        "TESTING.md",
+        "CONCERNS.md"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "STACK.md": {"const": "tech"},
+        "INTEGRATIONS.md": {"const": "tech"},
+        "ARCHITECTURE.md": {"const": "arch"},
+        "STRUCTURE.md": {"const": "arch"},
+        "CONVENTIONS.md": {"const": "quality"},
+        "TESTING.md": {"const": "quality"},
+        "CONCERNS.md": {"const": "concerns"}
+      }
+    }
+  }
+}

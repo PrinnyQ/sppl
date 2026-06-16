@@ -1,0 +1,136 @@
+schema_version: 1
+id: sppl
+version: 0.1.55
+type: skill-pack
+name: SPPL Skill Pack
+entry_skill: sppl
+source_root: skills/sppl
+source_layout: packed
+install_layout: flat-codebuddy-skills
+
+summary: >-
+  SPPL is maintained in ai-hub as one packed skill source tree. During
+  project-bootstrap installation, the packed phase skills under phases/ are
+  expanded into standard CodeBuddy skill directories under .codebuddy/skills/.
+
+compatibility:
+  source_registry_root: skills
+  runtime_registry_root: .codebuddy/skills
+  runtime_skill_pattern: .codebuddy/skills/{skill_id}/SKILL.md
+  phases_are_source_only: true
+  phases_must_be_flattened_on_install: true
+
+install_contract:
+  description: >-
+    Project bootstrap must install every listed skill as an independent
+    CodeBuddy skill directory. The router may invoke sppl-open, sppl-design,
+    sppl-prepare, sppl-build, sppl-verify, sppl-archive, sppl-hotfix, and
+    sppl-tweak by skill id only after this flattening step.
+  prune_runtime_paths:
+    - sppl/agents
+    - sppl/phases
+    - sppl/doc
+    - sppl/manifest.yaml
+  required_runtime_skills:
+    - sppl
+    - sppl-open
+    - sppl-design
+    - sppl-prepare
+    - sppl-build
+    - sppl-verify
+    - sppl-archive
+    - sppl-hotfix
+    - sppl-tweak
+
+skills:
+  - id: sppl
+    role: router
+    source: SKILL.md
+    install: sppl/SKILL.md
+    include:
+      - CHANGELOG.md
+      - THIRD_PARTY_NOTICES.md
+      - requirements.txt
+      - reference/**
+      - schemas/**
+      - scripts/**
+      - templates/**
+      - evals/**
+
+  - id: sppl-open
+    role: phase
+    workflow: full
+    phase: open
+    source: phases/sppl-open/SKILL.md
+    install: sppl-open/SKILL.md
+    depends_on:
+      - sppl
+
+  - id: sppl-design
+    role: phase
+    workflow: full
+    phase: design
+    source: phases/sppl-design/SKILL.md
+    install: sppl-design/SKILL.md
+    depends_on:
+      - sppl
+
+  - id: sppl-prepare
+    role: phase
+    workflow: full
+    phase: prepare
+    source: phases/sppl-prepare/SKILL.md
+    install: sppl-prepare/SKILL.md
+    depends_on:
+      - sppl
+
+  - id: sppl-build
+    role: phase
+    workflow: full
+    phase: build
+    source: phases/sppl-build/SKILL.md
+    install: sppl-build/SKILL.md
+    depends_on:
+      - sppl
+
+  - id: sppl-verify
+    role: phase
+    workflow: full
+    phase: verify
+    source: phases/sppl-verify/SKILL.md
+    install: sppl-verify/SKILL.md
+    depends_on:
+      - sppl
+
+  - id: sppl-archive
+    role: phase
+    workflow: full
+    phase: archive
+    source: phases/sppl-archive/SKILL.md
+    install: sppl-archive/SKILL.md
+    depends_on:
+      - sppl
+
+  - id: sppl-hotfix
+    role: preset
+    workflow: hotfix
+    source: phases/sppl-hotfix/SKILL.md
+    install: sppl-hotfix/SKILL.md
+    depends_on:
+      - sppl
+
+  - id: sppl-tweak
+    role: preset
+    workflow: tweak
+    source: phases/sppl-tweak/SKILL.md
+    install: sppl-tweak/SKILL.md
+    depends_on:
+      - sppl
+
+validation:
+  source_checks:
+    - every skills[].source path exists under source_root
+    - every source SKILL.md frontmatter name matches skills[].id
+  install_checks:
+    - every install_contract.required_runtime_skills entry has one skills[].install mapping
+    - generated runtime layout contains .codebuddy/skills/{skill_id}/SKILL.md for every required skill

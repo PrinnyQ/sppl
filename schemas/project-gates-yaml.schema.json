@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "project-gates.yaml",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "tdd": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "legacy_paths": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "build": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "build_command": {"type": ["string", "null"]},
+        "test_command": {"type": ["string", "null"]},
+        "lint_command": {"type": ["string", "null"]},
+        "required_services": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "e2e": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "required": {"type": ["boolean", "string", "null"]},
+        "command": {"type": ["string", "null"]},
+        "required_services": {"type": "array", "items": {"type": "string"}},
+        "fixtures": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "config_ownership": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pattern", "owner"],
+        "additionalProperties": false,
+        "properties": {
+          "pattern": {"type": "string"},
+          "owner": {"type": "string"},
+          "allowed_actions": {"type": "array", "items": {"type": "string"}},
+          "forbidden_actions": {"type": "array", "items": {"type": "string"}},
+          "required_evidence": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "verify": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "forbidden_files": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "test_reports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["format", "path"],
+        "additionalProperties": false,
+        "properties": {
+          "format": {"enum": ["pytest-json", "junit-xml", "go-test-json"]},
+          "path": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "application_assembly": {
+      "type": "object",
+      "required": ["required"],
+      "additionalProperties": false,
+      "properties": {
+        "required": {"type": "boolean"},
+        "critical_paths": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "description", "composition_roots", "components", "verification_tasks"],
+            "additionalProperties": false,
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "description": {"type": "string", "minLength": 1},
+              "composition_roots": {
+                "type": "array",
+                "minItems": 1,
+                "items": {"type": "string", "minLength": 1}
+              },
+              "components": {
+                "type": "array",
+                "minItems": 1,
+                "items": {"type": "string", "minLength": 1}
+              },
+              "verification_tasks": {
+                "type": "array",
+                "minItems": 1,
+                "items": {"type": "string", "minLength": 1}
+              },
+              "lifecycle_components": {
+                "type": "array",
+                "items": {"type": "string", "minLength": 1}
+              },
+              "external_boundaries": {
+                "type": "array",
+                "items": {"type": "string", "minLength": 1}
+              }
+            }
+          }
+        }
+      }
+    },
+    "archive": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "push_to_remote": {"type": "boolean"}
+      }
+    }
+  }
+}

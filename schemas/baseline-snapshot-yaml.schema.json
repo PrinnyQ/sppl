@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "baseline-snapshot.yaml",
+  "type": "object",
+  "required": ["schema_version", "kind", "collected_at", "status", "checks"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"enum": [1]},
+    "kind": {"enum": ["baseline-snapshot"]},
+
+    "collected_at": {"type": "string"},
+    "status": {"enum": ["pass", "blocked"]},
+    "context": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "source", "severity", "status", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "category": {"type": "string"},
+          "source": {"type": "string"},
+          "severity": {"enum": ["required", "optional"]},
+          "status": {"enum": ["pass", "warn", "fail", "skipped"]},
+          "summary": {"type": "string"},
+          "evidence": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
+      }
+    },
+    "failures": {"type": "array", "items": {"type": "string"}},
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "redaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "policy": {"type": "string"},
+        "secrets_redacted": {"type": "boolean"}
+      }
+    }
+  }
+}

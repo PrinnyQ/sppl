@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": ".sppl/build-checkpoint.yaml",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "change",
+    "phase",
+    "task_id",
+    "status",
+    "started_at",
+    "updated_at",
+    "head_ref",
+    "files",
+    "note"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "integer", "const": 1},
+    "change": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "phase": {"const": "build"},
+    "task_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["in-progress", "blocked", "completed"]},
+    "started_at": {"type": "string", "minLength": 1},
+    "updated_at": {"type": "string", "minLength": 1},
+    "head_ref": {"type": ["string", "null"]},
+    "files": {"type": "array", "items": {"type": "string"}},
+    "note": {"type": ["string", "null"]},
+    "last_command": {"type": ["string", "null"]}
+  }
+}

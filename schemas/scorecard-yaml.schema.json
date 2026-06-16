@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scorecard.yaml",
+  "type": "object",
+  "required": ["schema_version", "kind", "generated_at", "benchmark", "scores", "overall", "evidence", "missing_evidence"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"enum": [1]},
+    "kind": {"enum": ["sppl-scorecard"]},
+    "generated_at": {"type": "string"},
+    "benchmark": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "task_id": {"type": ["string", "null"]},
+        "workflow": {"enum": ["full", "hotfix", "tweak", null]},
+        "has_e2e": {"type": "boolean"},
+        "baseline_harness": {"type": ["string", "null"]}
+      }
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "overall": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mean_numeric_score": {"type": ["number", "null"]},
+        "research_selection_score": {"type": ["number", "null"]},
+        "production_scale_score": {"type": ["number", "null"]}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "missing_evidence": {"type": "array", "items": {"type": "string"}}
+  }
+}

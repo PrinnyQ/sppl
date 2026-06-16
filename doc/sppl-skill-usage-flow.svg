@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 -40.0 1210.0 1557.5" width="1210" height="1558" style="background:#ffffff;font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;">
+<defs>
+<marker id="ah-0F766E" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0F766E" /></marker>
+<marker id="ah-E65100" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#E65100" /></marker>
+<marker id="ah-2E7D32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2E7D32" /></marker>
+<marker id="ah-6A1B9A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6A1B9A" /></marker>
+<marker id="ah-C2185B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C2185B" /></marker>
+<marker id="ah-374151" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#374151" /></marker>
+<marker id="ah-1565C0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1565C0" /></marker>
+</defs>
+<rect x="400" y="430" width="380" height="850" rx="8" ry="8" fill="#dbeafe" stroke="#1565C0" stroke-width="2" opacity="0.42" stroke-dasharray="8,6" />
+<rect x="50" y="500" width="330" height="280" rx="8" ry="8" fill="#fff3bf" stroke="#E65100" stroke-width="2" opacity="0.42" stroke-dasharray="8,6" />
+<rect x="840" y="500" width="330" height="280" rx="8" ry="8" fill="#ede9fe" stroke="#6A1B9A" stroke-width="2" opacity="0.42" stroke-dasharray="8,6" />
+<rect x="80" y="150" width="280" height="130" rx="8" ry="8" fill="#f3f4f6" stroke="#374151" stroke-width="2" opacity="1.0"  />
+<rect x="850" y="130" width="320" height="150" rx="8" ry="8" fill="#f3f4f6" stroke="#374151" stroke-width="2" opacity="1.0"  />
+<ellipse cx="620.0" cy="115.0" rx="110.0" ry="35.0" fill="#d1fae5" stroke="#2E7D32" stroke-width="2" opacity="1.0"  />
+<rect x="450" y="180" width="320" height="95" rx="8" ry="8" fill="#dbeafe" stroke="#1565C0" stroke-width="2" opacity="1.0"  />
+<rect x="450" y="320" width="320" height="110" rx="8" ry="8" fill="#c3fae8" stroke="#0F766E" stroke-width="2" opacity="1.0"  />
+<rect x="430" y="480" width="320" height="95" rx="8" ry="8" fill="#a5d8ff" stroke="#1565C0" stroke-width="2" opacity="1.0"  />
+<rect x="430" y="610" width="320" height="110" rx="8" ry="8" fill="#d0bfff" stroke="#6A1B9A" stroke-width="2" opacity="1.0"  />
+<rect x="430" y="755" width="320" height="110" rx="8" ry="8" fill="#fff3bf" stroke="#E65100" stroke-width="2" opacity="1.0"  />
+<rect x="430" y="900" width="320" height="110" rx="8" ry="8" fill="#d1fae5" stroke="#2E7D32" stroke-width="2" opacity="1.0"  />
+<rect x="430" y="1045" width="320" height="105" rx="8" ry="8" fill="#ffc9c9" stroke="#C2185B" stroke-width="2" opacity="1.0"  />
+<rect x="430" y="1185" width="320" height="105" rx="8" ry="8" fill="#c3fae8" stroke="#0F766E" stroke-width="2" opacity="1.0"  />
+<ellipse cx="590.0" cy="1390.0" rx="110.0" ry="40.0" fill="#d1fae5" stroke="#2E7D32" stroke-width="2" opacity="1.0"  />
+<rect x="80" y="560" width="270" height="165" rx="8" ry="8" fill="#fff3bf" stroke="#E65100" stroke-width="2" opacity="1.0"  />
+<rect x="870" y="560" width="270" height="165" rx="8" ry="8" fill="#ede9fe" stroke="#6A1B9A" stroke-width="2" opacity="1.0"  />
+<rect x="40" y="915" width="340" height="245" rx="8" ry="8" fill="#f3f4f6" stroke="#374151" stroke-width="2" opacity="1.0"  />
+<path d="M 620,150 L 620,180" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-1565C0)" />
+<path d="M 360,218 L 450,218" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" stroke-dasharray="8,6" marker-end="url(#ah-374151)" />
+<path d="M 610,275 L 610,320" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-1565C0)" />
+<path d="M 610,430 L 610,480" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-1565C0)" />
+<path d="M 450,375 L 215,375 L 215,560" fill="none" stroke="#E65100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-E65100)" />
+<path d="M 770,375 L 1005,375 L 1005,560" fill="none" stroke="#6A1B9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-6A1B9A)" />
+<path d="M 590,575 L 590,610" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-1565C0)" />
+<path d="M 590,720 L 590,755" fill="none" stroke="#6A1B9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-6A1B9A)" />
+<path d="M 590,865 L 590,900" fill="none" stroke="#E65100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-E65100)" />
+<path d="M 590,1010 L 590,1045" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-2E7D32)" />
+<path d="M 590,1150 L 590,1185" fill="none" stroke="#C2185B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-C2185B)" />
+<path d="M 590,1290 L 590,1350" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"  marker-end="url(#ah-0F766E)" />
+<path d="M 750,1098 L 820,1098 L 820,955 L 750,955" fill="none" stroke="#C2185B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" stroke-dasharray="8,6" marker-end="url(#ah-C2185B)" />
+<text x="610.0" y="21.3" font-size="26" fill="#1e40af" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="610.0" dy="0">SPPL skill 使用流程图</tspan></text>
+<text x="620.0" y="61.1" font-size="16" fill="#3b82f6" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="620.0" dy="0">sppl 负责路由；phase skill 执行门禁；superpowers 仅作为当前阶段 helper</tspan></text>
+<text x="220.0" y="189.8" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="220.0" dy="0">状态与证据输入</tspan></text>
+<text x="220.0" y="208.6" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="220.0" dy="0">.sppl.yaml</tspan></text>
+<text x="220.0" y="227.3" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="220.0" dy="0">trace.jsonl</tspan></text>
+<text x="220.0" y="246.1" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="220.0" dy="0">OpenSpec artifacts</tspan></text>
+<text x="1010.0" y="181.5" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="1010.0" dy="0">安装展开</tspan></text>
+<text x="1010.0" y="199.0" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="1010.0" dy="0">manifest.yaml packed source</tspan></text>
+<text x="1010.0" y="216.5" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="1010.0" dy="0">生成 9 个 runtime skills</tspan></text>
+<text x="1010.0" y="234.0" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="1010.0" dy="0">sppl + open/design/.../tweak</tspan></text>
+<text x="620.0" y="107.3" font-size="18" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="620.0" dy="0">用户触发</tspan></text>
+<text x="620.0" y="129.8" font-size="18" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="620.0" dy="0">@sppl</tspan></text>
+<text x="610.0" y="210.6" font-size="16" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="610.0" dy="0">sppl 路由器</tspan></text>
+<text x="610.0" y="230.6" font-size="16" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="610.0" dy="0">定位 active change</tspan></text>
+<text x="610.0" y="250.6" font-size="16" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="610.0" dy="0">读取状态并恢复上下文</tspan></text>
+<text x="610.0" y="349.8" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="610.0" dy="0">工作流与阶段路由</tspan></text>
+<text x="610.0" y="368.6" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="610.0" dy="0">hotfix / tweak 优先</tspan></text>
+<text x="610.0" y="387.3" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="610.0" dy="0">full 按 phase 路由</tspan></text>
+<text x="610.0" y="406.1" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="610.0" dy="0">无状态先选择 workflow</tspan></text>
+<text x="590.0" y="502.3" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">sppl-open</tspan></text>
+<text x="590.0" y="521.0" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">init change shell</tspan></text>
+<text x="590.0" y="539.8" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">proposal 草稿</tspan></text>
+<text x="590.0" y="558.5" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">set-phase → design</tspan></text>
+<text x="590.0" y="639.8" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">sppl-design</tspan></text>
+<text x="590.0" y="658.5" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">brainstorming helper</tspan></text>
+<text x="590.0" y="677.3" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">proposal / tasks / specs</tspan></text>
+<text x="590.0" y="696.0" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">design doc + 用户确认</tspan></text>
+<text x="590.0" y="784.8" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">sppl-prepare</tspan></text>
+<text x="590.0" y="803.5" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">writing-plans helper</tspan></text>
+<text x="590.0" y="822.3" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">prepare / verification-guide</tspan></text>
+<text x="590.0" y="841.0" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">task-gates / baseline snapshot</tspan></text>
+<text x="590.0" y="929.8" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">sppl-build</tspan></text>
+<text x="590.0" y="948.5" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">TDD / debugging / plans</tspan></text>
+<text x="590.0" y="967.3" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">实现任务并写 task_results</tspan></text>
+<text x="590.0" y="986.0" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">记录 command_run</tspan></text>
+<text x="590.0" y="1072.3" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">sppl-verify</tspan></text>
+<text x="590.0" y="1091.0" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">校验 gates 与 specs</tspan></text>
+<text x="590.0" y="1109.8" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">review reports</tspan></text>
+<text x="590.0" y="1128.5" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">失败 return_to_build</tspan></text>
+<text x="590.0" y="1212.3" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">sppl-archive</tspan></text>
+<text x="590.0" y="1231.0" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">run-summary.yaml</tspan></text>
+<text x="590.0" y="1249.8" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">openspec archive</tspan></text>
+<text x="590.0" y="1268.5" font-size="15" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">rewrite-paths → done</tspan></text>
+<text x="590.0" y="1382.3" font-size="18" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">done</tspan></text>
+<text x="590.0" y="1404.8" font-size="18" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="590.0" dy="0">归档完成</tspan></text>
+<text x="215.0" y="610.2" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="215.0" dy="0">sppl-hotfix</tspan></text>
+<text x="215.0" y="627.7" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="215.0" dy="0">复现或说明不可复现</tspan></text>
+<text x="215.0" y="645.2" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="215.0" dy="0">systematic-debugging</tspan></text>
+<text x="215.0" y="662.7" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="215.0" dy="0">轻量 task-gates</tspan></text>
+<text x="215.0" y="680.2" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="215.0" dy="0">open → build → verify → archive</tspan></text>
+<text x="1005.0" y="610.2" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="1005.0" dy="0">sppl-tweak</tspan></text>
+<text x="1005.0" y="627.7" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="1005.0" dy="0">记录无行为变化意图</tspan></text>
+<text x="1005.0" y="645.2" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="1005.0" dy="0">TDD exempt-with-reason</tspan></text>
+<text x="1005.0" y="662.7" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="1005.0" dy="0">轻量 verification-report</tspan></text>
+<text x="1005.0" y="680.2" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="1005.0" dy="0">open → build → verify → archive</tspan></text>
+<text x="210.0" y="996.5" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="210.0" dy="0">硬规则</tspan></text>
+<text x="210.0" y="1014.0" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="210.0" dy="0">full: prepare gate 前不写生产代码</tspan></text>
+<text x="210.0" y="1031.5" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="210.0" dy="0">hotfix: 复现/说明前不写代码</tspan></text>
+<text x="210.0" y="1049.0" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="210.0" dy="0">tweak: 记录无行为变化前不写代码</tspan></text>
+<text x="210.0" y="1066.5" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="210.0" dy="0">禁止手改 phase / gates / trace</tspan></text>
+<text x="210.0" y="1084.0" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="210.0" dy="0">只用 sppl_state.py 改状态</tspan></text>
+<text x="822" y="1021.5" font-size="14" fill="#C2185B" text-anchor="start" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="822" dy="0">失败回 build</tspan></text>
+<text x="822" y="1043.5" font-size="14" fill="#C2185B" text-anchor="start" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="822" dy="0">verify 阶段不直接修代码</tspan></text>
+<text x="638" y="451.5" font-size="14" fill="#1565C0" text-anchor="start" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="638" dy="0">workflow=full</tspan></text>
+<text x="220" y="393.5" font-size="14" fill="#E65100" text-anchor="start" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="220" dy="0">workflow=hotfix</tspan></text>
+<text x="850" y="393.5" font-size="14" fill="#6A1B9A" text-anchor="start" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="850" dy="0">workflow=tweak</tspan></text>
+<text x="650.0" y="1471.5" font-size="14" fill="#374151" text-anchor="middle" style="font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;"><tspan x="650.0" dy="0">输出：.excalidraw + SVG；流程线已执行 validate / render / inspect</tspan></text>
+</svg>

@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": ".sppl/state.yaml",
+  "type": "object",
+  "required": ["workflow", "phase", "status", "change", "artifacts", "environment", "configuration", "verification", "execution", "handoff", "review", "gates"],
+  "additionalProperties": false,
+  "properties": {
+    "workflow": {"enum": ["full", "hotfix", "tweak"]},
+    "phase": {"enum": ["open", "design", "prepare", "build", "verify", "archive", "done", "abandoned"]},
+    "status": {"enum": ["active", "blocked", "abandoned", "merged", "completed"]},
+    "change": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+        "created_at": {"type": ["string", "null"]},
+        "base_ref": {"type": ["string", "null"]},
+        "primary_model": {"type": ["string", "null"]},
+        "reviewer_model": {"type": ["string", "null"]}
+      }
+    },
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "artifact": {"type": ["string", "null"]},
+        "sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+        "contract": {"type": ["string", "null"]},
+        "contract_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "proposal": {"type": ["string", "null"]},
+        "design": {"type": ["string", "null"]},
+        "clarifications": {"type": ["string", "null"]},
+        "tasks": {"type": ["string", "null"]},
+        "project_gates": {"type": ["string", "null"]},
+        "design_doc": {"type": ["string", "null"]},
+        "design_snapshot": {"type": ["string", "null"]},
+        "design_review": {"type": ["string", "null"]},
+        "prepare": {"type": ["string", "null"]},
+        "verification_guide": {"type": ["string", "null"]},
+        "task_gates": {"type": ["string", "null"]},
+        "baseline_snapshot": {"type": ["string", "null"]},
+        "trace": {"type": ["string", "null"]},
+        "verification_report": {"type": ["string", "null"]},
+        "review_report": {"type": ["string", "null"]},
+        "maintainability_report": {"type": ["string", "null"]},
+        "run_summary": {"type": ["string", "null"]},
+        "scorecard": {"type": ["string", "null"]}
+      }
+    },
+    "environment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "package_manager": {"type": ["string", "null"]},
+        "build_command": {"type": ["string", "null"]},
+        "test_command": {"type": ["string", "null"]},
+        "lint_command": {"type": ["string", "null"]},
+        "required_services": {"type": "array", "items": {"type": "string"}},
+        "missing_dependencies": {"type": "array", "items": {"type": "string"}},
+        "baseline_status": {"enum": ["pending", "pass", "fail", "blocked"]},
+        "e2e_snapshot_status": {"enum": ["pending", "pass", "fail", "blocked"]}
+      }
+    },
+    "configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["pending", "confirmed", "not-applicable", "blocked"]},
+        "notes": {"type": ["string", "null"]}
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "e2e": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "required": {"type": ["boolean", "string", "null"]},
+            "command": {"type": ["string", "null"]},
+            "reason": {"type": ["string", "null"]}
+          }
+        }
+      }
+    },
+    "execution": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "isolation": {"enum": [null, "branch", "worktree"]},
+        "build_mode": {"enum": [null, "subagent-driven-development", "executing-plans"]},
+        "tdd_policy": {"enum": [null, "strict", "characterization", "exempt-with-reason"]}
+      }
+    },
+    "handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "design_context": {"type": ["string", "null"]},
+        "hash": {"type": ["string", "null"]},
+        "generated_at": {"type": ["string", "null"]}
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "design": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "coverage": {"enum": ["pending", "passed", "blocked"]},
+            "adversarial": {"enum": ["pending", "passed", "blocked"]},
+            "blockers": {"enum": ["pending", "none", "blocked"]},
+            "reviewer": {"enum": [null, "main", "subagent"]}
+          }
+        },
+        "correctness": {"enum": ["required", "skipped"]},
+        "maintainability": {"enum": ["required", "skipped"]},
+        "adversarial": {"enum": ["v1.1", "enabled"]},
+        "simplification": {"enum": ["maintainability-section", "skipped"]},
+        "cross_model": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {"type": "boolean"},
+            "reviewer_model": {"type": ["string", "null"]}
+          }
+        }
+      }
+    },
+    "gates": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "open": {"enum": ["pending", "passed", "failed"]},
+        "design": {"enum": ["pending", "passed", "failed"]},
+        "prepare": {"enum": ["pending", "passed", "failed"]},
+        "build": {"enum": ["pending", "passed", "failed"]},
+        "verify": {"enum": ["pending", "passed", "failed"]},
+        "archive": {"enum": ["pending", "passed", "failed"]}
+      }
+    }
+  }
+}

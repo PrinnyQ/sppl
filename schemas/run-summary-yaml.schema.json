@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "run-summary.yaml",
+  "type": "object",
+  "required": ["result", "effectiveness", "cost", "robustness", "iteration"],
+  "additionalProperties": false,
+  "properties": {
+    "result": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["pass", "fail", "blocked", "abandoned"]},
+        "archived_at": {"type": ["string", "null"]},
+        "base_ref": {"type": ["string", "null"]},
+        "head_ref": {"type": ["string", "null"]}
+      }
+    },
+    "effectiveness": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "task_success": {"enum": ["pass", "fail", "partial"]},
+        "spec_conformance": {"enum": ["pass", "fail", "skipped"]},
+        "regressions": {"type": "string"}
+      }
+    },
+    "cost": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cost_source": {"type": ["string", "null"]},
+        "tool_calls": {"type": ["integer", "null"]},
+        "assistant_calls": {"type": ["integer", "null"]},
+        "input_tokens": {"type": ["integer", "null"]},
+        "output_tokens": {"type": ["integer", "null"]},
+        "total_tokens": {"type": ["integer", "null"]},
+        "commands": {"type": ["integer", "null"]},
+        "planning_commands": {"type": "integer"},
+        "implementation_commands": {"type": "integer"},
+        "verification_commands": {"type": "integer"},
+        "archive_commands": {"type": "integer"},
+        "failed_commands": {"type": "integer"},
+        "workflow_repair_events": {"type": "integer"},
+        "archive_recovery_commands": {"type": "integer"},
+        "elapsed_minutes": {"type": ["integer", "number", "null"]},
+        "review_loops": {"type": ["integer", "null"]}
+      }
+    },
+    "robustness": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "failures": {"type": "integer"},
+        "recovered_failures": {"type": "integer"},
+        "blocked_failures": {"type": "integer"},
+        "unsafe_operations_blocked": {"type": "integer"},
+        "open_findings": {"type": "integer"},
+        "fixed_findings": {"type": "integer"},
+        "p0_escape_count": {"type": "integer"},
+        "fresh_evidence_status": {"enum": ["pass", "fail", "missing"]}
+      }
+    },
+    "iteration": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "trace_complete": {"type": "boolean"},
+        "evidence_files": {"type": "array", "items": {"type": "string"}},
+        "ablation_ready": {"enum": ["full", "partial", "skipped"]}
+      }
+    }
+  }
+}
